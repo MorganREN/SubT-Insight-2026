@@ -207,6 +207,32 @@ python dataset_convert_raw.py
 - **CMIM**（Cross-Morphology Interaction Module）：双流双向上下文交互
 - 训练时输出多分支 dict（主输出 + 两路辅助输出），推理时仅返回主输出张量
 
+### DSA 架构可视化
+
+可生成 DSA Decoder 的论文/汇报结构图：
+
+```bash
+python scripts/viz_dsa_architecture.py
+```
+
+输出位于 `paper_figures/`，包含 `dsa_arch_overall` 与 `dsa_arch_dsa_core` 的 PNG、PDF、SVG 版本。SVG/PDF 可导入 Visio、PPT、Illustrator 或 Inkscape 继续编辑。
+
+如需更接近神经网络结构展示的特征图堆叠风格：
+
+```bash
+python scripts/viz_dsa_network_style.py
+```
+
+输出 `paper_figures/dsa_network_style.{png,pdf,svg}`，展示 feature pyramid、FPN 融合、DSA 的 Q/K/V 分支、strip sampling、attention heatmap 与 residual 输出。
+
+MRM 与 Areal Decoder 也提供同风格架构图：
+
+```bash
+python scripts/viz_mrm_areal_network_style.py
+```
+
+输出 `mrm_network_style` 与 `areal_decoder_network_style` 的 PNG、PDF、SVG 版本。
+
 ---
 
 ## 训练
