@@ -47,4 +47,4 @@ sacct -u $USER -S 2026-04-01 -X --format=JobID,JobName%28,Account,AllocTRES%60,E
 - 账户 `________`，分区 `gpu_cuda`，QoS `gpu`，卡型 `________`（建议 H100 或 A100，全部组一致）。
 - 每作业 1 GPU、8 CPU、48 GB 内存、单次时限 12 h，最多 2 个并发。
 - 试跑 ≤2 GPU·h。完整档上限 220 GPU·h，缩减档上限 160 GPU·h，两档不叠加。
-- 数据去重后训练切片会减少，每次耗时应低于上表。G2 试跑后按实测更新。
+- D2 候选划分的训练切片为 10,321 张，每轮 323 步，H100 上 MDS Full 折算约 4.2 h/次。总次数取决于评估设计，见 [D2_PROTOCOL.md](D2_PROTOCOL.md) 第 4 节。G2 试跑后按实测更新。
