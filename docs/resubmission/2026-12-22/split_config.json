@@ -1,0 +1,20 @@
+{
+  "ledger": "outputs/2026-12-22/mds_d1_data_inventory/source_ledger.csv",
+  "ledger_sha256": "fa55c02591936b34463adf844d9c9aff358a5658a342fefc32b300e290ec92ad",
+  "seed": 20261222,
+  "ratios": {"train": 0.7, "dev": 0.1, "eval": 0.2},
+  "exclude": {
+    "L327": "标注属于另一张图（内嵌 L326.jpg）"
+  },
+  "keep_override": {
+    "C149": "C175"
+  },
+  "pending": {
+    "EL1": "EL1 标 B、L315 标 G，种类数相同，待作者选定",
+    "L3": "L3 只标 W、L71 只标 B，区域互补，待作者选定或合并"
+  },
+  "same_scene_pairs": [
+    ["KL14", "KL701"], ["KL52", "KL571"], ["KL52", "KL80"], ["KL469", "KL473"],
+    ["KL470", "KL473"], ["L138", "L289"], ["KL686", "KL687"], ["KL687", "KL878"]
+  ]
+}
