@@ -51,6 +51,7 @@ CKPT="${OUTPUT_DIR}/best.pth"
 TRAIN_CMD=(
   python scripts/train.py
   --use_tmds
+  --check
   --data_root "$DATA_PATCH"
   --extra_data_roots "$ROBOFLOW_DATA"
   --output_dir "$OUTPUT_DIR"

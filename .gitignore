@@ -224,3 +224,7 @@ outputs_*/
 *.pth
 .codex
 .codex/
+
+
+# 全局 *.png 已 ignore，这里反向放行 paper_figures 下的 PNG
+paper_figures
